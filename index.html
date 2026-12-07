@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ray Zonoz</title>
+  <meta name="description" content="Ray Zonoz — personal portfolio." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a href="#top" class="nav__logo" aria-label="Home"><span>R</span><span>Z</span></a>
+    <nav class="nav__links">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact" class="nav__cta">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero__bg" style="background-image:url('assets/hero.jpg')" aria-hidden="true"></div>
+      <div class="hero__grid" aria-hidden="true"></div>
+      <div class="hero__inner">
+        <p class="mono eyebrow reveal"><span class="dot"></span> <span data-field="location"></span></p>
+        <h1 class="hero__name chrome reveal" data-field="name"></h1>
+        <p class="hero__headline reveal" data-field="headline"></p>
+        <div class="hero__actions reveal">
+          <a class="btn btn--chrome" href="#experience">View experience</a>
+          <a class="btn btn--ghost" data-link="linkedin" target="_blank" rel="noopener">LinkedIn ↗</a>
+        </div>
+      </div>
+      <div class="stats" id="stats"></div>
+      <a href="#about" class="scroll mono" aria-label="Scroll down">SCROLL<span></span></a>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="section__head reveal">
+        <span class="mono idx">01</span>
+        <h2 class="chrome">About</h2>
+        <span class="rule"></span>
+      </div>
+      <div class="about reveal" id="about-text"></div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section section--texture" id="experience">
+      <div class="section__head reveal">
+        <span class="mono idx">02</span>
+        <h2 class="chrome">Experience</h2>
+        <span class="rule"></span>
+      </div>
+      <ol class="timeline" id="timeline"></ol>
+    </section>
+
+    <!-- SKILLS + EDUCATION -->
+    <section class="section" id="skills">
+      <div class="section__head reveal">
+        <span class="mono idx">03</span>
+        <h2 class="chrome">Skills &amp; Education</h2>
+        <span class="rule"></span>
+      </div>
+      <div class="split">
+        <div class="panel reveal">
+          <p class="mono label">// Skills</p>
+          <ul class="chips" id="skills-list"></ul>
+        </div>
+        <div class="panel reveal">
+          <p class="mono label">// Education</p>
+          <ul class="edu" id="edu-list"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact">
+      <div class="contact__ring" aria-hidden="true"></div>
+      <p class="mono eyebrow reveal">04 — Get in touch</p>
+      <h2 class="contact__title chrome reveal">Let's connect.</h2>
+      <div class="hero__actions reveal" id="contact-actions">
+        <a class="btn btn--chrome" data-link="linkedin" target="_blank" rel="noopener">Message on LinkedIn ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer mono">
+    <span>© <span id="year"></span> <span data-field="name"></span></span>
+    <span>Built with care</span>
+  </footer>
+
+  <script src="content.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
